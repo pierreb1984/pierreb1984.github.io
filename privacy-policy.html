@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité — Bingy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0a0a0f;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 0 16px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 0 80px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .logo-text {
+      font-size: 28px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #0066FF, #9333EA);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 40px;
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(0, 102, 255, 0.1), rgba(147, 51, 234, 0.1));
+      border: 1px solid rgba(0, 102, 255, 0.3);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+
+    .highlight-box p {
+      font-size: 15px;
+      color: #c0c8ff;
+    }
+
+    .highlight-box strong {
+      color: #ffffff;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #1e1e2e;
+    }
+
+    p {
+      font-size: 14px;
+      color: #aaa;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      font-size: 14px;
+      color: #aaa;
+      padding: 4px 0 4px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: #4466ff;
+    }
+
+    a {
+      color: #6699ff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .service-block {
+      background: #111120;
+      border: 1px solid #1e1e2e;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+    }
+
+    .service-block strong {
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .service-block p {
+      margin: 4px 0 0;
+      font-size: 13px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.15);
+      color: #22c55e;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .badge.warn {
+      background: rgba(245, 158, 11, 0.15);
+      color: #f59e0b;
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+
+    footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid #1e1e2e;
+      font-size: 12px;
+      color: #555;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="logo">
+      <span class="logo-text">Bingy▶</span>
+    </div>
+
+    <h1>Politique de confidentialité</h1>
+    <p class="updated">Dernière mise à jour : Mars 2026</p>
+
+    <div class="highlight-box">
+      <p>
+        <strong>En résumé :</strong> Bingy ne collecte aucune donnée personnelle identifiable.
+        Toutes tes préférences (liste, notes, historique) sont stockées <strong>uniquement sur ton téléphone</strong>,
+        jamais sur nos serveurs.
+      </p>
+    </div>
+
+    <h2>1. Qui sommes-nous ?</h2>
+    <p>
+      Bingy est une application mobile de découverte de séries et films, développée et publiée par Pierre Blaise.
+      Pour toute question relative à cette politique, contacte-nous à :
+      <a href="mailto:pierreblaise.pro@gmail.com">pierreblaise.pro@gmail.com</a>
+    </p>
+
+    <h2>2. Données stockées localement</h2>
+    <p>
+      Les informations suivantes sont enregistrées <strong>sur ton appareil uniquement</strong>
+      via le stockage local de l'application (AsyncStorage). Elles ne sont jamais transmises à nos serveurs.
+    </p>
+    <ul>
+      <li>Ta liste de séries et films sauvegardés ("À voir")</li>
+      <li>Les séries et films marqués comme vus</li>
+      <li>Tes notes personnelles (étoiles)</li>
+      <li>Ton historique de consultation récente</li>
+      <li>Tes abonnements aux notifications de séries</li>
+      <li>Tes préférences d'affichage (mode Séries / Films)</li>
+    </ul>
+    <p>
+      Ces données peuvent être supprimées à tout moment en désinstallant l'application ou
+      en vidant les données de l'app depuis les paramètres de ton téléphone.
+    </p>
+
+    <h2>3. Services tiers utilisés</h2>
+
+    <div class="service-block">
+      <strong>TMDB — The Movie Database</strong>
+      <span class="badge">Aucune donnée personnelle</span>
+      <p>
+        Bingy utilise l'API TMDB pour récupérer les informations sur les séries et films
+        (titres, affiches, descriptions, notes). Aucune donnée personnelle n'est envoyée à TMDB.
+        Les requêtes contiennent uniquement des identifiants de contenus.
+        <a href="https://www.themoviedb.org/privacy-policy" target="_blank">Politique TMDB →</a>
+      </p>
+    </div>
+
+    <div class="service-block">
+      <strong>OneSignal — Notifications push</strong>
+      <span class="badge warn">Identifiant appareil</span>
+      <p>
+        Pour envoyer des notifications (nouveaux épisodes, sorties à venir), Bingy utilise OneSignal.
+        OneSignal collecte un identifiant anonyme de ton appareil (push token) pour acheminer
+        les notifications. Aucune information personnelle (nom, email, localisation) n'est associée
+        à cet identifiant.
+        <a href="https://onesignal.com/privacy_policy" target="_blank">Politique OneSignal →</a>
+      </p>
+    </div>
+
+    <div class="service-block">
+      <strong>Streaming Availability API (RapidAPI)</strong>
+      <span class="badge">Aucune donnée personnelle</span>
+      <p>
+        Utilisée pour récupérer les liens directs vers les plateformes de streaming (Netflix, Prime, etc.).
+        Les requêtes contiennent uniquement des identifiants de contenus, jamais d'informations personnelles.
+      </p>
+    </div>
+
+    <div class="service-block">
+      <strong>JustWatch</strong>
+      <span class="badge">Aucune donnée personnelle</span>
+      <p>
+        Utilisé pour résoudre les liens de streaming (notamment Canal+ / MyCanal).
+        Les requêtes ne contiennent aucune donnée personnelle.
+      </p>
+    </div>
+
+    <h2>4. Publicité et tracking</h2>
+    <p>
+      Bingy ne contient <strong>aucune publicité</strong> et n'utilise <strong>aucun outil de tracking
+      comportemental</strong> (Google Analytics, Firebase Analytics, etc.).
+    </p>
+
+    <h2>5. Partage de données</h2>
+    <p>
+      Bingy ne vend, ne loue et ne partage aucune donnée personnelle avec des tiers,
+      au-delà des services techniques listés ci-dessus, nécessaires au fonctionnement de l'app.
+    </p>
+
+    <h2>6. Tes droits (RGPD)</h2>
+    <p>
+      Conformément au Règlement Général sur la Protection des Données (RGPD) :
+    </p>
+    <ul>
+      <li><strong>Droit d'accès</strong> : toutes tes données sont visibles dans l'app elle-même</li>
+      <li><strong>Droit de suppression</strong> : désinstaller l'app supprime toutes les données locales</li>
+      <li><strong>Droit d'opposition aux notifications</strong> : désactive-les depuis les paramètres de ton téléphone</li>
+    </ul>
+    <p>
+      Pour toute demande relative à tes données ou à cette politique, contacte-nous :
+      <a href="mailto:pierreblaise.pro@gmail.com">pierreblaise.pro@gmail.com</a>
+    </p>
+
+    <h2>7. Modifications de cette politique</h2>
+    <p>
+      Cette politique peut être mise à jour. La date de dernière modification est indiquée
+      en haut de cette page. En continuant à utiliser Bingy après une modification,
+      tu acceptes la politique mise à jour.
+    </p>
+
+    <footer>
+      © 2026 Bingy — Pierre Blaise · <a href="mailto:pierreblaise.pro@gmail.com">pierreblaise.pro@gmail.com</a>
+    </footer>
+
+  </div>
+</body>
+</html>
